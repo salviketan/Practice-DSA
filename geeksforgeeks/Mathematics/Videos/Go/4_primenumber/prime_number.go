@@ -3,7 +3,7 @@ package main
 import "fmt"
 
 func isPrime(num int) bool {
-	if num == 1 {
+	if num <= 1 {
 		return false
 	}
 	i := 2
@@ -17,7 +17,7 @@ func isPrime(num int) bool {
 }
 
 func isPrime2(num int) bool {
-	if num == 1 {
+	if num <= 1 {
 		return false
 	}
 	if num == 2 || num == 3 {
