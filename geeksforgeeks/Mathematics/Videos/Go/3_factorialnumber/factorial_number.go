@@ -27,7 +27,7 @@ func factorialRecursion(numb *int) (int, error) {
 		return -1, errors.New("Can't process negative number.")
 	}
 
-	if *numb == 0 {
+	if *numb == 0 || *numb == 1 {
 		return 1, nil
 	}
 	next := *numb - 1
@@ -44,7 +44,7 @@ func factorialRecursion(numb *int) (int, error) {
 // 		return -1
 // 	}
 
-// 	if numb == 0 {
+// 	if numb == 0 || numb == 1 {
 // 		return 1
 // 	}
 
