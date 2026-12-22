@@ -1,6 +1,6 @@
-package main
+package primenumber
 
-import "fmt"
+// import "fmt"
 
 func isPrime(num int) bool {
 	if num <= 1 {
@@ -16,7 +16,7 @@ func isPrime(num int) bool {
 	return true
 }
 
-func isPrime2(num int) bool {
+func IsPrime2(num int) bool {
 	if num <= 1 {
 		return false
 	}
@@ -34,23 +34,23 @@ func isPrime2(num int) bool {
 	return true
 }
 
-func main() {
-	var numb int
-	fmt.Printf("Enter number: ")
-	fmt.Scanln(&numb)
+// func main() {
+// 	var numb int
+// 	fmt.Printf("Enter number: ")
+// 	fmt.Scanln(&numb)
 
-	result := isPrime(numb)
-	if result {
-		fmt.Println("Number is prime.")
-	} else {
-		fmt.Println("Number is not prime.")
-	}
+// 	result := isPrime(numb)
+// 	if result {
+// 		fmt.Println("Number is prime.")
+// 	} else {
+// 		fmt.Println("Number is not prime.")
+// 	}
 
-	result2 := isPrime2(numb)
-	if result2 {
-		fmt.Println("Number is prime.")
-	} else {
-		fmt.Println("Number is not prime.")
-	}
+// 	result2 := isPrime2(numb)
+// 	if result2 {
+// 		fmt.Println("Number is prime.")
+// 	} else {
+// 		fmt.Println("Number is not prime.")
+// 	}
 
-}
+// }
