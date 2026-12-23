@@ -1,6 +1,6 @@
 # 1. Naive way
 def divisors(n):
-    for i in range(1,n+1):
+    for i in range(1, n + 1):
         if n % i == 0:
             print(i)
 
@@ -11,9 +11,10 @@ def divisors_1(n):
     while n >= (i * i):
         if n % i == 0:
             print(i)
-            if (n//i) != i:
-                print(n//i)
+            if (n // i) != i:
+                print(n // i)
         i += 1
+
 
 # 3. More Efficient Approach
 def divisors_2(n):
@@ -23,8 +24,8 @@ def divisors_2(n):
             print(i)
         i += 1
     while i > 0:
-        if n % i == 0:
-            print(n//i)
+        if n % i == 0 and not (i >= n / i):
+            print(n // i)
         i -= 1
 
 
@@ -34,4 +35,4 @@ if __name__ == "__main__":
     print("result 2")
     divisors_1(45)
     print("result 3")
-    divisors_2(45)
+    divisors_2(30)
