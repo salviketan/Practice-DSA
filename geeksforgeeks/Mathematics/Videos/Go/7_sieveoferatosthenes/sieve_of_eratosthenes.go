@@ -39,7 +39,7 @@ func sieveOfEratosthenes2(numb int) {
 func sieveOfEratosthenes3(numb int) {
 	var isComposite = make([]bool, numb+1)
 	fmt.Printf("result 3: ")
-	for i := 2; i*i <= numb; i++ {
+	for i := 2; i <= numb; i++ {
 		if !isComposite[i] {
 			fmt.Printf("%v ", i)
 			for j := i * i; j <= numb; j = j + i {
@@ -47,12 +47,7 @@ func sieveOfEratosthenes3(numb int) {
 			}
 		}
 	}
-	fmt.Println(isComposite)
-	// for i := 2; i <= (len(isComposite) - 1); i++ {
-	// 	if !isComposite[i] {
-	// 		fmt.Printf("%d ", i)
-	// 	}
-	// }
+
 	fmt.Println()
 }
 
